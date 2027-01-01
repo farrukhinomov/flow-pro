@@ -1,7 +1,7 @@
 # Build context: the repository root.
 # The build stage always runs on the builder's own architecture and
 # cross-compiles for the target, so ARM images build without emulation.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0.404 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0.405 AS build
 ARG TARGETARCH
 WORKDIR /source
 

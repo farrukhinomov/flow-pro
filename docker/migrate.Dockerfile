@@ -2,7 +2,7 @@
 # One-shot image that applies pending database migrations and exits. It runs
 # before the API and worker start, so a failed migration stops a deployment
 # instead of leaving a crashing API.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0.404 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0.405 AS build
 ARG TARGETARCH
 WORKDIR /source
 
